@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://ceony1kg6t4il"]
+
+[ext_resource type="Script" uid="uid://cybm5sidlg2mt" path="res://script/coin_ui.gd" id="1_vrrsn"]
+
+[node name="Coin_UI" type="Control" unique_id=861915315]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 351.0
+offset_top = 362.0
+offset_right = -765.0
+offset_bottom = -264.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="." unique_id=824842177]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.46500003
+anchor_right = 0.5
+anchor_bottom = 0.46500003
+offset_left = -37.609283
+offset_top = -33.505013
+offset_right = -10.92514
+offset_bottom = -10.5050125
+scale = Vector2(2.623281, 2.623281)
+text = "+0"
+script = ExtResource("1_vrrsn")

@@ -1,0 +1,417 @@
+[gd_scene format=4 uid="uid://b7amrjcxso01y"]
+
+[ext_resource type="Script" uid="uid://cnafvdf1ar5i8" path="res://script/player.gd" id="1_nk6ge"]
+[ext_resource type="Texture2D" uid="uid://bifu6jctd0lkj" path="res://assets/character/idle/1.png" id="1_sqe0l"]
+[ext_resource type="Texture2D" uid="uid://cyysm7olitt8i" path="res://assets/character/idle/2.png" id="2_nk6ge"]
+[ext_resource type="Texture2D" uid="uid://c5gjys0xobvms" path="res://assets/character/idle/3.png" id="3_8lnkq"]
+[ext_resource type="Texture2D" uid="uid://dub422ax5tprm" path="res://assets/character/idle/4.png" id="4_qinb4"]
+[ext_resource type="Texture2D" uid="uid://c4msp3j0v3yq3" path="res://assets/character/idle/5.png" id="5_65n0x"]
+[ext_resource type="Texture2D" uid="uid://cdq66uou4hn3x" path="res://assets/character/idle/6.png" id="6_xijd0"]
+[ext_resource type="Texture2D" uid="uid://c5iowxekkj127" path="res://assets/character/idle/7.png" id="7_x1vjc"]
+[ext_resource type="Texture2D" uid="uid://canwlblbl7p8t" path="res://assets/character/idle/8.png" id="8_7ekih"]
+[ext_resource type="Texture2D" uid="uid://dilci73a8br8b" path="res://assets/character/idle/9.png" id="9_m06ms"]
+[ext_resource type="Texture2D" uid="uid://cmfapvk06oqyi" path="res://assets/character/idle/10.png" id="10_y6xer"]
+[ext_resource type="Texture2D" uid="uid://c8ix5x2satn8c" path="res://assets/character/idle/11.png" id="11_hi48d"]
+[ext_resource type="Texture2D" uid="uid://ctvuf56vnqtq6" path="res://assets/character/idle/12.png" id="12_tbaeb"]
+[ext_resource type="Texture2D" uid="uid://kw80u42cyua1" path="res://assets/character/idle/13.png" id="13_i7hh8"]
+[ext_resource type="Texture2D" uid="uid://0d06q6p5bpem" path="res://assets/character/idle/14.png" id="14_u4rer"]
+[ext_resource type="Texture2D" uid="uid://cy58ry7w662uw" path="res://assets/character/idle/15.png" id="15_dcone"]
+[ext_resource type="Texture2D" uid="uid://dwdf41utxehk5" path="res://assets/character/idle/16.png" id="16_csh65"]
+[ext_resource type="Texture2D" uid="uid://blbfpsp62doi3" path="res://assets/character/idle/17.png" id="17_xb3eq"]
+[ext_resource type="Texture2D" uid="uid://bfc1tquo5lriw" path="res://assets/character/idle/18.png" id="18_yjmlt"]
+[ext_resource type="Texture2D" uid="uid://w0vnvs4mox3s" path="res://assets/character/idle/19.png" id="19_5evs5"]
+[ext_resource type="Texture2D" uid="uid://ccntf2gxcuqd6" path="res://assets/character/idle/20.png" id="20_hn5mm"]
+[ext_resource type="Texture2D" uid="uid://b3ir7m551u4xb" path="res://assets/character/idle/21.png" id="21_510wr"]
+[ext_resource type="Texture2D" uid="uid://gv7q51wiwmj" path="res://assets/character/idle/22.png" id="22_5vhbh"]
+[ext_resource type="Texture2D" uid="uid://bnouipjusie8e" path="res://assets/character/idle/23.png" id="23_jadke"]
+[ext_resource type="Texture2D" uid="uid://b1n6x4k8dm46j" path="res://assets/character/idle/24.png" id="24_7jtf8"]
+[ext_resource type="Texture2D" uid="uid://8tjcqx6ivh6j" path="res://assets/character/idle/25.png" id="25_kabvr"]
+[ext_resource type="Texture2D" uid="uid://ciomij17f2jdf" path="res://assets/character/idle/26.png" id="26_7udv6"]
+[ext_resource type="Texture2D" uid="uid://lsn04aw0eafx" path="res://assets/tileset/world_tileset.png" id="28_8lnkq"]
+[ext_resource type="Texture2D" uid="uid://c6f1qctdp33id" path="res://assets/character/jump/1.png" id="29_510wr"]
+[ext_resource type="Texture2D" uid="uid://u8s5gg836nur" path="res://assets/character/run/1.png" id="29_xb3eq"]
+[ext_resource type="Texture2D" uid="uid://cwiw5td6dnjuk" path="res://assets/character/jump/2.png" id="30_5vhbh"]
+[ext_resource type="Texture2D" uid="uid://de6y47xttuowd" path="res://assets/character/run/2.png" id="30_yjmlt"]
+[ext_resource type="Texture2D" uid="uid://byjor831uio0k" path="res://assets/character/run/3.png" id="31_5evs5"]
+[ext_resource type="Texture2D" uid="uid://bgmw70feop27d" path="res://assets/character/jump/3.png" id="31_jadke"]
+[ext_resource type="Texture2D" uid="uid://dytr1xpcaj26q" path="res://assets/character/jump/4.png" id="32_7jtf8"]
+[ext_resource type="Texture2D" uid="uid://0ouph02b84eb" path="res://assets/character/run/4.png" id="32_hn5mm"]
+[ext_resource type="Texture2D" uid="uid://coisp5udtrih" path="res://assets/character/run/5.png" id="33_510wr"]
+[ext_resource type="Texture2D" uid="uid://df3ilo8u65wk2" path="res://assets/character/run/6.png" id="34_5vhbh"]
+[ext_resource type="Texture2D" uid="uid://7642hqqy2468" path="res://assets/character/run/7.png" id="35_jadke"]
+[ext_resource type="Texture2D" uid="uid://dq2bvlxx8xpcy" path="res://assets/character/run/8.png" id="36_7jtf8"]
+[ext_resource type="Texture2D" uid="uid://bnjs8v8x3j2vx" path="res://assets/character/run/9.png" id="37_kabvr"]
+[ext_resource type="Texture2D" uid="uid://b2i0gkek22fmw" path="res://assets/character/run/10.png" id="38_7udv6"]
+[ext_resource type="Texture2D" uid="uid://dmcnn2llwge86" path="res://assets/character/run/11.png" id="39_3xv63"]
+[ext_resource type="Texture2D" uid="uid://b7vv787lbrper" path="res://assets/character/run/12.png" id="40_gyww0"]
+[ext_resource type="Texture2D" uid="uid://dbqjr24ft0v3e" path="res://assets/character/run/13.png" id="41_70ceg"]
+[ext_resource type="Texture2D" uid="uid://d2d2vkdfotpjb" path="res://assets/character/run/14.png" id="42_iuyfv"]
+[ext_resource type="Script" uid="uid://d0l6kpy45kett" path="res://script/kill_zone.gd" id="47_5vhbh"]
+[ext_resource type="Script" uid="uid://d8qtn2d7u5ex" path="res://script/countdown.gd" id="47_jadke"]
+[ext_resource type="PackedScene" uid="uid://bgkidmx6mfv6l" path="res://scene/coin.tscn" id="49_7jtf8"]
+[ext_resource type="PackedScene" uid="uid://ceony1kg6t4il" path="res://scene/coin_ui.tscn" id="50_kabvr"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qinb4"]
+texture = ExtResource("28_8lnkq")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:0/0 = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:0/0 = 0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:0/0 = 0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:0/0 = 0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:0/0 = 0
+9:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:0/0 = 0
+10:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:0/0 = 0
+11:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:1/0 = 0
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:1/0 = 0
+8:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:1/0 = 0
+9:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:1/0 = 0
+10:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+11:1/0 = 0
+11:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:2/0 = 0
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:4/0 = 0
+3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:4/0 = 0
+4:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+0:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+4:3/0 = 0
+3:3/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+3:6/0 = 0
+3:7/0 = 0
+3:8/0 = 0
+1:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_65n0x"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_qinb4")
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3xv63"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_sqe0l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_nk6ge")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_8lnkq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_qinb4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_65n0x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_xijd0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_x1vjc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_7ekih")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_m06ms")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_y6xer")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_hi48d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_tbaeb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_i7hh8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_u4rer")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_dcone")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_csh65")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_xb3eq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_yjmlt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_5evs5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_hn5mm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_510wr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_5vhbh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_jadke")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_7jtf8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_kabvr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_7udv6")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 20.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("29_510wr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_5vhbh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_jadke")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_7jtf8")
+}],
+"loop": true,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("29_xb3eq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_yjmlt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_5evs5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_hn5mm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_510wr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_5vhbh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_jadke")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_7jtf8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_kabvr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_7udv6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_3xv63")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_gyww0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_70ceg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_iuyfv")
+}],
+"loop": true,
+"name": &"run",
+"speed": 20.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_sqe0l"]
+radius = 12.0
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_nk6ge"]
+distance = -736.0
+
+[node name="GamesUAS" type="Node2D" unique_id=1548300991]
+position = Vector2(-576, -329)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1973336153]
+texture_filter = 1
+position = Vector2(275, 612)
+tile_map_data = PackedByteArray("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")
+tile_set = SubResource("TileSet_65n0x")
+
+[node name="player" type="CharacterBody2D" parent="." unique_id=362516106]
+texture_filter = 1
+position = Vector2(63, 598.00006)
+scale = Vector2(1.5, 1.5)
+script = ExtResource("1_nk6ge")
+
+[node name="Coin_UI" parent="player" unique_id=861915315 instance=ExtResource("50_kabvr")]
+offset_left = 5.333332
+offset_top = -42.666718
+offset_right = 5.333332
+offset_bottom = -42.666718
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="player" unique_id=537613157]
+scale = Vector2(0.6, 0.6)
+skew = 0.02094395
+sprite_frames = SubResource("SpriteFrames_3xv63")
+animation = &"jump"
+autoplay = "idle"
+frame_progress = 0.075958185
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player" unique_id=737168794]
+position = Vector2(1.3333334, 1.3333334)
+shape = SubResource("CapsuleShape2D_sqe0l")
+
+[node name="Camera2D" type="Camera2D" parent="player" unique_id=528331256]
+position = Vector2(66.00001, -46.00004)
+zoom = Vector2(2, 2)
+limit_left = -10000056
+limit_top = -9999988
+limit_right = 9999944
+limit_bottom = 712
+limit_smoothed = true
+position_smoothing_enabled = true
+rotation_smoothing_enabled = true
+
+[node name="Countdown" type="Label" parent="player" unique_id=223756714]
+offset_left = 1.3333325
+offset_top = -27.333334
+offset_right = 33.999996
+offset_bottom = -4.333334
+scale = Vector2(0.5256717, 0.5256717)
+script = ExtResource("47_jadke")
+
+[node name="Timer" type="Timer" parent="player/Countdown" unique_id=522017898]
+
+[node name="KillZone" type="Area2D" parent="." unique_id=1648614194]
+position = Vector2(2, 1)
+script = ExtResource("47_5vhbh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="KillZone" unique_id=1753894009]
+position = Vector2(240, 380)
+shape = SubResource("WorldBoundaryShape2D_nk6ge")
+
+[node name="Timer" type="Timer" parent="KillZone" unique_id=1146982601]
+one_shot = true
+
+[node name="Coin" parent="KillZone" unique_id=2115247499 instance=ExtResource("49_7jtf8")]
+position = Vector2(574, 345)
+
+[node name="Coin2" parent="KillZone" unique_id=1851689615 instance=ExtResource("49_7jtf8")]
+position = Vector2(1246, 619)
+scale = Vector2(1.5, 1.5)
+
+[node name="Coin" parent="." unique_id=154279825 instance=ExtResource("49_7jtf8")]
+position = Vector2(342, 877)
+
+[node name="Coin2" parent="." unique_id=1446194137 instance=ExtResource("49_7jtf8")]
+position = Vector2(749, 860)
+
+[node name="StatusLabel" type="Label" parent="." unique_id=1354538213]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "\"\""
+
+[connection signal="timeout" from="player/Countdown/Timer" to="player/Countdown" method="_on_timer_timeout"]
+[connection signal="body_entered" from="KillZone" to="KillZone" method="_on_body_entered"]
+[connection signal="timeout" from="KillZone/Timer" to="KillZone" method="_on_timer_timeout"]
